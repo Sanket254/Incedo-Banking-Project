@@ -1,4 +1,7 @@
-# 🏦 Incedo Digital Banking Portal
+## Live Deployed Link - http://incedo-banking-ui-sanket.s3-website.ap-south-1.amazonaws.com
+
+
+# Incedo Digital Banking Portal
 
 An enterprise-grade, full-stack digital banking and financial services web application built with **ASP.NET Core 8 Web API**, **React 18 with TypeScript**, and **MySQL 8.4**. 
 
@@ -6,7 +9,7 @@ The system simulates core retail banking functions including secure customer onb
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 1. [System Architecture](#-system-architecture)
 2. [Tech Stack Breakdown](#-tech-stack-breakdown)
 3. [Key Features & Business Capabilities](#-key-features--business-capabilities)
@@ -21,7 +24,7 @@ The system simulates core retail banking functions including secure customer onb
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 The application adopts a classic 3-Tier Cloud Architecture deployed completely on AWS infrastructure:
 
@@ -52,7 +55,7 @@ The application adopts a classic 3-Tier Cloud Architecture deployed completely o
 
 ---
 
-## 🛠️ Tech Stack Breakdown
+## Tech Stack Breakdown
 
 ### **Frontend**
 * **Framework:** React 18 (Vite build tool)
@@ -77,7 +80,7 @@ The application adopts a classic 3-Tier Cloud Architecture deployed completely o
 
 ---
 
-## 💡 Key Features & Business Capabilities
+## Key Features & Business Capabilities
 
 ### **1. Customer Portal**
 * **Instant Digital Account Provisioning:** Upon user registration, the system automatically generates a unique 10-digit savings account number formatted as `INCXXXXXXXX`.
@@ -92,7 +95,7 @@ The application adopts a classic 3-Tier Cloud Architecture deployed completely o
 
 ---
 
-## 🗄️ Database Schema & Entity Models
+## Database Schema & Entity Models
 
 The database consists of **5 interconnected tables** with strong relational integrity rules enforced by Entity Framework Core migrations.
 
@@ -170,7 +173,7 @@ The database consists of **5 interconnected tables** with strong relational inte
 
 ---
 
-## 🔒 Security & Authentication Architecture
+## Security & Authentication Architecture
 
 * **Stateless Token Authentication:** Utilizes **JSON Web Tokens (JWT)** signed with a 256-bit secret key (`HMAC-SHA256`).
 * **Password Hashing:** Passwords are never stored in plain text. All credentials are salted and hashed using **BCrypt** (`workFactor = 11`).
@@ -179,7 +182,7 @@ The database consists of **5 interconnected tables** with strong relational inte
 
 ---
 
-## 🧮 Business Logic & Mathematical Calculations
+## Business Logic & Mathematical Calculations
 
 ### **1. Tiered Interest Rate Structure**
 The backend applies dynamic interest rates for Fixed Deposits based on the term duration:
@@ -202,7 +205,7 @@ $$\text{Can Process} = \neg \text{Exists}\Big(\text{InterestAccrualLogs} \mid \t
 
 ---
 
-## 📡 API Endpoint Specification
+## API Endpoint Specification
 
 ### **Authentication Controller (`/api/Auth`)**
 | Method | Endpoint | Authorization | Description |
@@ -231,7 +234,7 @@ $$\text{Can Process} = \neg \text{Exists}\Big(\text{InterestAccrualLogs} \mid \t
 
 ---
 
-## 🧪 Automated Testing Suite
+## Automated Testing Suite
 
 The application includes an **xUnit** unit testing suite located in the `BankingBackend.Tests` project. 
 
@@ -249,7 +252,7 @@ dotnet test
 
 ---
 
-## 💻 Local Development & Setup Guide
+## Local Development & Setup Guide
 
 ### **Prerequisites**
 * [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
@@ -301,7 +304,7 @@ The client will start at `http://localhost:5173`.
 
 ---
 
-## ☁️ AWS Cloud Deployment Guide
+## AWS Cloud Deployment Guide
 
 ### **1. Database (Amazon RDS)**
 * Engine: MySQL 8.4 LTS Free Tier.
@@ -319,7 +322,7 @@ The client will start at `http://localhost:5173`.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Incedo Mini project/
